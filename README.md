@@ -222,3 +222,6 @@ What is still missing
 This project is made by Broccoli and that is the real energy
 
 The software side is already pretty solid and the hardware side is basically in place now The 3D enclosure and PCB are done The only real big gap left is the firmware and that is where the focus needs to be next
+
+once nigga is always a nigga
+
